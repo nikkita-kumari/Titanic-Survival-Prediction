@@ -94,7 +94,7 @@ Titanic-Survival-Prediction/
 1. Clone this repository
 
 ```bash
-git clone https://github.com/your-username/Titanic-Survival-Prediction.git
+git clone https://github.com/nikkita-kumari/Titanic-Survival-Prediction.git
 ```
 
 2. Install the required libraries
